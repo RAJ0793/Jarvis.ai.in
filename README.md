@@ -2,7 +2,7 @@
 
 > **Lightweight • Offline-Friendly • Future-Ready**
 
-JARVIS is a personal AI assistant built to provide essential productivity tools while remaining lightweight and usable without constant internet access.  
+JARVIS or Justified Adaptive and Responsive Versatile Intelligence System is a personal autonomous agentic AI assistant built to provide essential productivity tools while remaining lightweight and usable without constant internet access.  
 Version 1.0 focuses on building a **strong and reliable foundation** for a much larger AI ecosystem planned in future releases.
 
 ---
